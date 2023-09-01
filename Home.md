@@ -39,7 +39,7 @@ To access settings it is good to use a recognizable icon, so I used a cog.
 ### Roster
 Creating the roster timetable required a new way of storing data, I ended up creating a layout of data which can be stored the same way as the flights (split with a space).
 
-![image](https://github.com/adamjkeith/HR_Tracking_WebApplication/assets/57180415/9ab943c7-36d3-40d5-9db9-c810fe5108a8)
+![image](https://github.com/adamjkeith/HR_Tracking_WebApplication/assets/57180415/23c9f51d-d6e1-4435-8559-83f51353675b)
 
 
 
