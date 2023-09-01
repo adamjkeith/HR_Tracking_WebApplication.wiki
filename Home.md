@@ -33,5 +33,13 @@ Creating the login page was my next step, I created a simple form and then store
 ### Settings
 If there is a login page it means that employees should be able to change their password, so I worked on this next.
 ![image](https://github.com/adamjkeith/HR_Tracking_WebApplication/assets/57180415/808614bf-43b6-4b3b-8081-c67bee94585c)
+To access settings it is good to use a recognizable icon, so I used a cog.
+![image](https://github.com/adamjkeith/HR_Tracking_WebApplication/assets/57180415/53ea3e38-9875-46b2-b614-9363f86c0f9c)
+
+### Roster
+Creating the roster timetable required a new way of storing data, I ended up creating a layout of data which can be stored the same way as the flights (split with a space).
+
+![image](https://github.com/adamjkeith/HR_Tracking_WebApplication/assets/57180415/9ab943c7-36d3-40d5-9db9-c810fe5108a8)
+
 
 
